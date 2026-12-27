@@ -4,7 +4,7 @@
 	Copyright: 
 	Author: Intan Suraya
 	Date Created : 22nd December 2026 
-	Date Edited : 27th December 2026
+	Last Updated : 27th December 2026
 	Description: This program simulates a vending machine that offers four types of drinks. 
 	             It displays the available drinks and their respective prices, allowing users
 				 to select their preferred drink before proceeding with payment.
