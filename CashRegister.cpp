@@ -1,6 +1,7 @@
 
-
-// The implementation file of the class of CashRegister, CashRegister.cpp
+// The implementation file, CashRegister.cpp .
+// This file contains the respective definitions
+// of every member function declared inside the CashRegister.h .
 
 #include "CashRegister.h"
 
