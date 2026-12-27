@@ -97,17 +97,4 @@ void dispenseDrink( Drink& drink, CashRegister& cashRegister, const double& paid
 	cashRegister.updateBalance( drink.getUnitPrice() ); 
 }
 
-void updateInventory( Drink& drink, CashRegister& cashRegister )
-{
-	int lineLength = 50;
-	
-	for( int i=0; i<lineLength; i++ )
-	 cout<<'-';
-    
-    cout<<endl<<endl
-        <<" Drink name : "<<drink.getDrinkName()<<endl
-        <<" Latest quantity : "<<drink.getQuantity()<<endl
-        <<" Total cash in the cash box : RM "<<fixed<<setprecision(2)<<cashRegister.getCurrentBalance()<<endl;
-}
-
 // End of VendingMachine.cpp
