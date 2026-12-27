@@ -1,6 +1,7 @@
 
-// The header file, Drink.h
-// This file contains the definition of Drink class.
+// Drink.h
+//
+// The specification file for class Drink
 
 #ifndef DRINK_H
 #define DRINK_H
