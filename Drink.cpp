@@ -1,6 +1,7 @@
 
-
-// The implementation file for class Drink, Drink.cpp
+// The implementation file, Drink.cpp .
+// This file contains the respective definitions
+// of every member function declared inside the Drink.h .
 
 #include<string>
 #include "Drink.h"
