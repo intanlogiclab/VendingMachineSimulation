@@ -12,6 +12,5 @@ void getChoiceNumber( int& choiceNo );
 void sellDrink( Drink& drink, CashRegister& cashRegister );
 void collectPayment(Drink& drink, CashRegister& cashRegister, double& paidAmount );
 void dispenseDrink( Drink& drink, CashRegister& cashRegister, const double& paidAmount );
-void updateInventory( Drink& drink, CashRegister& cashRegister );
 
 // End of VendingMachine.h
