@@ -15,10 +15,10 @@ void displaySelections()
 {
 	cout<<" Welcome to Chillin' Vending Machine! "<<endl<<endl;
 	
-	cout<<" 1 Iced Chocolate      RM9.00"<<endl
-	    <<" 2 Milk Tea            RM8.00"<<endl
-	    <<" 3 White Coffee        RM7.00"<<endl
-	    <<" 4 Mango Smoothie      RM6.00"<<endl
+	cout<<" 1 Iced Chocolate      RM10.00"<<endl
+	    <<" 2 Milk Tea            RM9.00"<<endl
+	    <<" 3 White Coffee        RM8.00"<<endl
+	    <<" 4 Mango Smoothie      RM7.00"<<endl
 	    <<" 5 EXIT "<<endl<<endl;
 }
 
