@@ -1,7 +1,7 @@
 
 // Drink.h
 //
-// The specification file for class Drink
+// The specification file for the class Drink.
 
 #ifndef DRINK_H
 #define DRINK_H
