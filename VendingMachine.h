@@ -1,8 +1,6 @@
 
 
-// Header file VendingMachine.h
-// This file contains the functions prototypes of every function that is used
-// inside the main program.
+// The header file VendingMachine.h
 
 #include "Drink.h"
 #include "CashRegister.h"
