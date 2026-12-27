@@ -1,7 +1,7 @@
 
 /*
 	Name: Vending Machine Simulation
-	Copyright: 
+	Copyright: Copyright (c) 2026 Intan Suraya. All rights reserved.
 	Author: Intan Suraya
 	Date Created : 22nd December 2026 
 	Last Updated : 27th December 2026
