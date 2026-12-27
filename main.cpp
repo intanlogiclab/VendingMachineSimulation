@@ -1,12 +1,14 @@
 
 /*
-	Name: Vending Machine Versi Intan Suraya
+	Name: Vending Machine Simulation
 	Copyright: 
-	Author: Intan Suraya ( adapted from DS Malik's program - Shelly Candy Machine )
-	Date: 22/12/26 12:46 ( siap tulis code & debugged sampai nak nangis @ 4.52PM )
-	Description: Idk why am I so obsessed with vending machine programming ^^
-	             Dah hampir 1 jam aku menaip code ( Without planning on papers huhu ), 
-				 now aku nak pergi berak. 
+	Author: Intan Suraya
+	Date Created : 22nd December 2026 
+	Date Edited : 27th December 2026
+	Description: This program simulates a vending machine that offers four types of drinks. 
+	             It displays the available drinks and their respective prices, allowing users
+				 to select their preferred drink before proceeding with payment.
+				 The program supports only one order per session.
 */
 
 #include <iostream>
@@ -19,11 +21,11 @@ using namespace std;
 
 int main()
 {
-	// Drink's objects declaration
-	Drink icedMilo( "Iced Milo", 1, 4.50 );
-	Drink milkTea( "Milk Tea", 2, 4.00 );
-	Drink signatureCoco( "Signature Coco", 0, 9.90 );
-	Drink bangbangChocolate( "Bang Bang Chocolate", 4, 10.90 );
+	// Drink's objects declarations
+	Drink icedChocolate( "Iced Chocolate", 10, 10.00 );
+	Drink milkTea( "Milk Tea", 9, 9.00 );
+	Drink whiteCoffee( "White Coffee", 8, 8.00 );
+	Drink mangoSmoothie( "Mango Smoothie", 7, 7.00 );
 	
 	// CashRegister's object declaration
 	CashRegister cashBox( 250.00 );
@@ -36,23 +38,19 @@ int main()
 	switch( selectionNumber )
 	{
 		case 1 :
-           sellDrink( icedMilo, cashBox );
-           updateInventory( icedMilo, cashBox );
+           sellDrink( icedChocolate, cashBox );
 		   break;
 	    
 	    case 2 :
     	   sellDrink( milkTea, cashBox );
-           updateInventory( milkTea, cashBox );
  	       break;
  		
 		case 3 :
-           sellDrink( signatureCoco, cashBox );
-           updateInventory( signatureCoco, cashBox );
+           sellDrink( whiteCoffee, cashBox );
 		   break;
 	    
 	    case 4 :
-    	   sellDrink( bangbangChocolate, cashBox );
-           updateInventory( bangbangChocolate, cashBox );
+    	   sellDrink( mangoSmoothie, cashBox );
  	       break; 
  		
 		 case 5 : 
