@@ -1,6 +1,7 @@
 
-// The header file, CashRegister.h
-// This file contains the definition of CashRegister class.
+// CashRegister.h
+//
+// The specification file for the class CashRegister.
 
 #ifndef CASHREGISTER_H
 #define CASHREGISTER_H
