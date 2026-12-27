@@ -1,7 +1,7 @@
 
-// Implementation file VendingMachine.cpp .
-// This file contains the functions definitions of every function
-// declared inside the header file VendingMachine.h .
+// VendingMachine.cpp
+//
+// Contains the definitions of functions declared in VendingMachine.h 
 
 #include <iostream>
 #include <iomanip>
@@ -15,10 +15,10 @@ void displaySelections()
 {
 	cout<<" Welcome to Chillin' Vending Machine! "<<endl<<endl;
 	
-	cout<<" 1 Iced Milo           RM5.00"<<endl
-	    <<" 2 Milk Tea            RM4.00"<<endl
-	    <<" 3 Signature Coco      RM9.90"<<endl
-	    <<" 4 Bang Bang Chocolate RM10.90"<<endl
+	cout<<" 1 Iced Chocolate      RM9.00"<<endl
+	    <<" 2 Milk Tea            RM8.00"<<endl
+	    <<" 3 White Coffee        RM7.00"<<endl
+	    <<" 4 Mango Smoothie      RM6.00"<<endl
 	    <<" 5 EXIT "<<endl<<endl;
 }
 
