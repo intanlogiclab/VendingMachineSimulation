@@ -1,8 +1,7 @@
 
-
-// Implementation file, VendingMachine.cpp
-// This file contains the functions definitions of every function that is used
-// inside the main program.
+// Implementation file VendingMachine.cpp .
+// This file contains the functions definitions of every function
+// declared inside the header file VendingMachine.h .
 
 #include <iostream>
 #include <iomanip>
@@ -55,8 +54,6 @@ void collectPayment( Drink& drink, CashRegister& cashRegister, double& paidAmoun
 	cout<<" Please insert RM "<<fixed<<setprecision(2)<<drink.getUnitPrice()<<" : ";
 	cin>>paidAmount;
 	
-	// If paidAmount tak cukup semasa first payment, kita minta customer
-	// untuk cukupkan bayaran ^^
 	if( paidAmount < drink.getUnitPrice() )
 	{
 		double remainingAmount = drink.getUnitPrice() - paidAmount;
@@ -70,9 +67,6 @@ void collectPayment( Drink& drink, CashRegister& cashRegister, double& paidAmoun
         
         paidAmount = paidAmount + paidAmount2;        
          
-        // Kalau customer dah bayar dua kali, tapi paidAmount masih tak cukup,
-	    // then kita return balik duit kepada customer huhu
-	    // ( bukan malas nak layan ye ^^ )
         if( paidAmount < drink.getUnitPrice() )
         {
         	cout<<endl
