@@ -2,7 +2,7 @@
 /*
 	Name: Vending Machine Simulation
 	Copyright: Copyright (c) 2026 Intan Suraya. All rights reserved.
-	Author: Intan Suraya
+	Author: Intan Suraya ( @intanlogiclab )
 	Date Created : 22nd December 2026 
 	Last Updated : 27th December 2026
 	Description: This program simulates a vending machine that offers four types of drinks. 
