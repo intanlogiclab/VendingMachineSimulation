@@ -1,4 +1,7 @@
 
+## Try it Online
+[Click here to run Vending Machine Simulation]](https://www.online-ide.com/online_c++_ide)
+
 ## Sample Output 1
 ![Vending Machine Simulation](SampleOutput1.png)
 
@@ -10,6 +13,3 @@
 
 ## Sample Output 4
 ![Vending Machine Simulation](SampleOutput4.png)
-
-## Try it Online
-[Click here to run Vending Machine Simulation]](https://www.online-ide.com/online_c++_ide)
