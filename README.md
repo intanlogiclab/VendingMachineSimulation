@@ -1,2 +1,2 @@
 ## Try it Online
-[Click here to run Vending Machine Simulation]](https://onlinegdb.com/j2Qh-0C1B)
+[Click here to run Vending Machine Simulation]](https://www.online-ide.com/online_c++_ide)
