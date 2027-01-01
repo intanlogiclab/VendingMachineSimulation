@@ -13,3 +13,6 @@
 
 ## Sample Output 4
 ![Vending Machine Simulation](SampleOutput4.png)
+
+## Author
+This program was implemented by [Intan Suraya](https://github.com/intanlogiclab).
